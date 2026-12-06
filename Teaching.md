@@ -4,7 +4,24 @@ title: Teaching
 url: teaching
 ---
 
-I would like to thank all my professors who trusted me enough to allow me to serve as a Teaching Assistant for the courses listed below. Broadly speaking, my roles and responsibilities included formulating thought‑provoking, insightful assignments, quizzes, and examinations, preparing their respective solutions, and evaluating answer scripts. I was lucky enough to conduct a full-fledged lecture on the odd occasion. At IITH, I TA'd for:
+I would like to thank all my professors who trusted me enough to allow me to serve as a Teaching Assistant for the courses listed below. Broadly speaking, my roles and responsibilities included formulating thought‑provoking, insightful assignments, quizzes, and examinations, preparing their respective solutions, and evaluating answer scripts. I was lucky enough to conduct a full-fledged lecture on the odd occasion.
+
+At CMU, I've served as a TA for:
+
+<div class="xp">
+  <div class="xp-item">
+    <div class="xp-date">Spring '26</div>
+    <div class="xp-company"><strong class="accent">Introduction to Machine Learning for Engineers</strong></div>
+    <div class="xp-role">Teaching Assistant</div>
+    <div class="xp-meta">Instructors: <a href="https://www.andrew.cmu.edu/user/gaurij/">Dr. Gauri Joshi</a>, <a href="https://engineering.cmu.edu/directory/bios/joe-wong-carlee.html">Dr. Carlee Joe Wong</a></div>
+    <div class="xp-meta">Other TAs: Anupam Nayak, Hanqing Yang, Blessed Guda, Brandone Fonya, Candide Giramata, Gilbert Urinzwenimana, Victor Miene</div>
+    <div class="xp-links"><a href="https://www.andrew.cmu.edu/course/18-661/">Course website: 18661</a></div>
+  </div>
+</div>
+
+---
+
+At IITH, I TA'd for:
 
 <div class="xp">
   <div class="xp-item">
@@ -56,21 +73,6 @@ I would like to thank all my professors who trusted me enough to allow me to ser
     <div class="xp-role">Teaching Assistant</div>
     <div class="xp-meta">Instructor: <a href="https://people.iith.ac.in/sbadh/">Dr. Sushmee Badhulika</a></div>
     <div class="xp-meta">Other TAs: Lingam Nikhil, Manaswini Ravipati, Nishat Kumar Das, Om Priya Nanda, Piyush Kumar, Sourav Dhara</div>
-  </div>
-</div>
-
----
-
-At CMU, I've served as a TA for:
-
-<div class="xp">
-  <div class="xp-item">
-    <div class="xp-date">Spring '26</div>
-    <div class="xp-company"><strong class="accent">Introduction to Machine Learning for Engineers</strong></div>
-    <div class="xp-role">Teaching Assistant</div>
-    <div class="xp-meta">Instructors: <a href="https://www.andrew.cmu.edu/user/gaurij/">Dr. Gauri Joshi</a>, <a href="https://engineering.cmu.edu/directory/bios/joe-wong-carlee.html">Dr. Carlee Joe Wong</a></div>
-    <div class="xp-meta">Other TAs: Anupam Nayak, Hanqing Yang, Blessed Guda, Brandone Fonya, Candide Giramata, Gilbert Urinzwenimana, Victor Miene</div>
-    <div class="xp-links"><a href="https://www.andrew.cmu.edu/course/18-661/">Course website: 18661</a></div>
   </div>
 </div>
 
