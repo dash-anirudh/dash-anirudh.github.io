@@ -145,3 +145,6 @@ html[data-theme="dark"] .highlight .kt { color: #6cb6ff; }
 html[data-theme="dark"] .highlight .gh,
 html[data-theme="dark"] .highlight .gu { color: #9c9; }
 html[data-theme="dark"] .highlight .gp { color: #88f; }
+
+/* Purple/pink highlight (lighter so it reads on the dark background) */
+html[data-theme="dark"] strong.accent { color: #e08ef0; }
