@@ -103,3 +103,9 @@ strong.accent {
 .xp-company strong {
   font-weight: 400;
 }
+
+/* Vertical gap between one and two <br>s (about 1.4 lines).
+   Use <div class="spacer"></div> on its own line; change the height to taste. */
+.spacer {
+  height: 3.1rem;
+}
