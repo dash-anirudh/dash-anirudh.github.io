@@ -148,3 +148,10 @@ html[data-theme="dark"] .highlight .gp { color: #88f; }
 
 /* Purple/pink highlight (lighter so it reads on the dark background) */
 html[data-theme="dark"] strong.accent { color: #e08ef0; }
+
+/* Work experience entries */
+html[data-theme="dark"] .xp-item { border-left-color: #333; }
+html[data-theme="dark"] .xp-date,
+html[data-theme="dark"] .xp-note { color: #8a8a8a; }
+html[data-theme="dark"] .xp-role { color: #a0a0a0; }
+html[data-theme="dark"] .xp-company strong.accent a { color: inherit; }

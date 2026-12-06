@@ -34,3 +34,45 @@ h3 { font-size: 1.15rem; }
 strong.accent {
   color: #b23fc4;
 }
+
+/* Work experience entries (see the Work Experience section of the home post) */
+.xp-item {
+  margin-bottom: 1.5rem;
+  padding-left: 1rem;
+  border-left: 2px solid #e5e5e5;
+}
+.xp-date {
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: .75rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: #9a9a9a;
+}
+.xp-company {
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: 1.1rem;
+}
+.xp-note {
+  font-size: .85rem;
+  color: #9a9a9a;
+}
+.xp-role {
+  font-style: italic;
+  font-size: .9rem;
+  color: #717171;
+  margin-bottom: .35rem;
+}
+.xp-item p {
+  margin: 0;
+}
+.xp-item ul {
+  margin: .25rem 0 0;
+  padding-left: 1.25rem;
+}
+.xp-item li {
+  margin-bottom: .15rem;
+}
+/* Lab names that are links keep the accent color */
+.xp-company strong.accent a {
+  color: inherit;
+}
