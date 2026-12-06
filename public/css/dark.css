@@ -155,3 +155,8 @@ html[data-theme="dark"] .xp-date,
 html[data-theme="dark"] .xp-note { color: #8a8a8a; }
 html[data-theme="dark"] .xp-role { color: #a0a0a0; }
 html[data-theme="dark"] .xp-company strong.accent a { color: inherit; }
+
+/* Bold text inside a link keeps the link color (poole.css does this for light mode) */
+html[data-theme="dark"] a strong { color: inherit; }
+html[data-theme="dark"] .xp-meta { color: #a0a0a0; }
+html[data-theme="dark"] .xp-sep { color: #555; }

@@ -76,3 +76,25 @@ strong.accent {
 .xp-company strong.accent a {
   color: inherit;
 }
+
+/* Small link row and secondary details under an entry */
+.xp-links {
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: .85rem;
+  margin-top: .2rem;
+}
+.xp-sep {
+  color: #c0c0c0;
+  margin: 0 .35rem;
+}
+.xp-meta {
+  font-size: .85rem;
+  color: #717171;
+}
+.xp-meta + .xp-meta {
+  margin-top: .1rem;
+}
+/* Tighter spacing for lists of short entries (e.g. projects) */
+.xp-compact .xp-item {
+  margin-bottom: .9rem;
+}

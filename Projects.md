@@ -8,36 +8,74 @@ Please find some of the projects that I've completed below. Some of them are a r
 
 ## Machine Learning
 
-1. [**sRLM: small Recursive Language Models**](https://github.com/dash-anirudh/Small-Recursive-Language-Models)
+<div class="xp xp-compact">
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">sRLM: small Recursive Language Models</strong></div>
+    <div class="xp-links"><a href="https://github.com/dash-anirudh/Small-Recursive-Language-Models">GitHub</a></div>
+  </div>
 
-2. **Kilonova: A pair of LLM-judges can improve output quality**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Kilonova: A pair of LLM-judges can improve output quality</strong></div>
+  </div>
 
-3. **Sparse Orthogonal Initialization Techniques for Vision Transformers**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Sparse Orthogonal Initialization Techniques for Vision Transformers</strong></div>
+  </div>
 
-4. **Face Editing and Attribute Manipulation**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Face Editing and Attribute Manipulation</strong></div>
+  </div>
 
-5. [**Supervised Speech Enhancement using Transformers**](https://github.com/dash-anirudh/Supervised-Speech-Enhancement-Using-Transformers)
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Supervised Speech Enhancement using Transformers</strong></div>
+    <div class="xp-links"><a href="https://github.com/dash-anirudh/Supervised-Speech-Enhancement-Using-Transformers">GitHub</a></div>
+  </div>
+</div>
 
 ## Signal Processing, Compressed Sensing
 
-1. [**Column Bound for Orthogonal Matrix Factorization**](https://arxiv.org/abs/2405.12858)
+<div class="xp xp-compact">
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Column Bound for Orthogonal Matrix Factorization</strong></div>
+    <div class="xp-links"><a href="https://arxiv.org/abs/2405.12858">arXiv</a></div>
+  </div>
 
-2. **An In-Depth Analysis of Secret Image Sharing Schemes**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">An In-Depth Analysis of Secret Image Sharing Schemes</strong></div>
+  </div>
 
-3. **ICA based image denoising for MRI**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">ICA based image denoising for MRI</strong></div>
+  </div>
+</div>
 
 ## Electrical and Computer Systems
 
-1. [**RISC-V Simulator**](https://github.com/dash-anirudh/RISC-V_Simulator)
+<div class="xp xp-compact">
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">RISC-V Simulator</strong></div>
+    <div class="xp-links"><a href="https://github.com/dash-anirudh/RISC-V_Simulator">GitHub</a></div>
+  </div>
 
-2. **Photoplethysmogram**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Photoplethysmogram</strong></div>
+  </div>
 
-3. **Digital Clock**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Digital Clock</strong></div>
+  </div>
+</div>
 
 ## Miscellaneous
 
-1. **Short-term emergency relief to cyclone victims- a mobile substation-based solution**
+<div class="xp xp-compact">
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Short-term emergency relief to cyclone victims- a mobile substation-based solution</strong></div>
+  </div>
 
-2. **Solar photovoltaic cell with MPPT**
+  <div class="xp-item">
+    <div class="xp-company"><strong class="accent">Solar photovoltaic cell with MPPT</strong></div>
+  </div>
+</div>
 
 Some of the work mentioned above is available on my [GitHub](https://github.com/dash-anirudh).

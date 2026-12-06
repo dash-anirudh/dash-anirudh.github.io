@@ -6,48 +6,73 @@ url: teaching
 
 I would like to thank all my professors who trusted me enough to allow me to serve as a Teaching Assistant for the courses listed below. Broadly speaking, my roles and responsibilities included formulating thought‑provoking, insightful assignments, quizzes, and examinations, preparing their respective solutions, and evaluating answer scripts. I was lucky enough to conduct a full-fledged lecture on the odd occasion. At IITH, I TA'd for:
 
-1. **Differential Equations & Transform Techniques** (Spring '25)  
-   *Instructor: [Dr. Seshadri Sravan Kumar V.](https://people.iith.ac.in/seshadri/)*  
-   *Course website: [DETT2025](https://people.iith.ac.in/seshadri/Courses/DETT/DETT-2025.html)*  
-   *Teaching Assistant*  
-   *Other TAs: Satvik Bejugam*
+<div class="xp">
+  <div class="xp-item">
+    <div class="xp-date">Spring '25</div>
+    <div class="xp-company"><strong class="accent">Differential Equations &amp; Transform Techniques</strong></div>
+    <div class="xp-role">Teaching Assistant</div>
+    <div class="xp-meta">Instructor: <a href="https://people.iith.ac.in/seshadri/">Dr. Seshadri Sravan Kumar V.</a></div>
+    <div class="xp-meta">Other TAs: Satvik Bejugam</div>
+    <div class="xp-links"><a href="https://people.iith.ac.in/seshadri/Courses/DETT/DETT-2025.html">Course website: DETT2025</a></div>
+  </div>
 
-2. **Probability Theory** (Spring '24)  
-   *Instructor: [Dr. Aditya Siripuram](https://people.iith.ac.in/staditya/)*  
-   *Head Teaching Assistant*  
-   *Other TAs: Anand Mathapathi, Dhruv Srikanth, Kiran Yadav, Mirza Affan Ahmad Baig, Parv Chandola, Pratik Nikam, Pushkal Mishra, Satvik Bejugam*
+  <div class="xp-item">
+    <div class="xp-date">Spring '24</div>
+    <div class="xp-company"><strong class="accent">Probability Theory</strong></div>
+    <div class="xp-role">Head Teaching Assistant</div>
+    <div class="xp-meta">Instructor: <a href="https://people.iith.ac.in/staditya/">Dr. Aditya Siripuram</a></div>
+    <div class="xp-meta">Other TAs: Anand Mathapathi, Dhruv Srikanth, Kiran Yadav, Mirza Affan Ahmad Baig, Parv Chandola, Pratik Nikam, Pushkal Mishra, Satvik Bejugam</div>
+  </div>
 
-3. **Vector Calculus** (Spring '24)  
-   *Instructors: [Dr. Sumohana S. Channappayya](https://people.iith.ac.in/sumohana/), [Dr. Seshadri Sravan Kumar V.](https://people.iith.ac.in/seshadri/), [Dr. Lakshmi Prasad Natarajan](https://people.iith.ac.in/lakshminatarajan/)*  
-   *Teaching Assistant*  
-   *Other TAs: Divyanshu Bhatt, Hitesh Donepudi, Satvik Bejugam*
+  <div class="xp-item">
+    <div class="xp-date">Spring '24</div>
+    <div class="xp-company"><strong class="accent">Vector Calculus</strong></div>
+    <div class="xp-role">Teaching Assistant</div>
+    <div class="xp-meta">Instructors: <a href="https://people.iith.ac.in/sumohana/">Dr. Sumohana S. Channappayya</a>, <a href="https://people.iith.ac.in/seshadri/">Dr. Seshadri Sravan Kumar V.</a>, <a href="https://people.iith.ac.in/lakshminatarajan/">Dr. Lakshmi Prasad Natarajan</a></div>
+    <div class="xp-meta">Other TAs: Divyanshu Bhatt, Hitesh Donepudi, Satvik Bejugam</div>
+  </div>
 
-4. **Convex Optimization** (Spring '24)  
-   *Instructor: [Dr. Seshadri Sravan Kumar V.](https://people.iith.ac.in/seshadri/)*  
-   *Course website: [CO2024](https://people.iith.ac.in/seshadri/Courses/ConvexOpt/CO-2024.html)*  
-   *Teaching Assistant*  
-   *Other TAs: Beaula Mahima, Divyanshu Bhatt, Kaustubh Gupta*
+  <div class="xp-item">
+    <div class="xp-date">Spring '24</div>
+    <div class="xp-company"><strong class="accent">Convex Optimization</strong></div>
+    <div class="xp-role">Teaching Assistant</div>
+    <div class="xp-meta">Instructor: <a href="https://people.iith.ac.in/seshadri/">Dr. Seshadri Sravan Kumar V.</a></div>
+    <div class="xp-meta">Other TAs: Beaula Mahima, Divyanshu Bhatt, Kaustubh Gupta</div>
+    <div class="xp-links"><a href="https://people.iith.ac.in/seshadri/Courses/ConvexOpt/CO-2024.html">Course website: CO2024</a></div>
+  </div>
 
-5. **Matrix Theory** (Fall '23)  
-   *Instructor: [Dr. Seshadri Sravan Kumar V.](https://people.iith.ac.in/seshadri/)*  
-   *Course website: [MT2023](https://people.iith.ac.in/seshadri/Courses/MatrixTheory/MT-2023.html)*  
-   *Head Teaching Assistant*  
-   *Other TAs: Divyanshu Bhatt, Hitesh Donepudi, Gaurang Dahad, Pratik Nikam, Satvik Bejugam*
+  <div class="xp-item">
+    <div class="xp-date">Fall '23</div>
+    <div class="xp-company"><strong class="accent">Matrix Theory</strong></div>
+    <div class="xp-role">Head Teaching Assistant</div>
+    <div class="xp-meta">Instructor: <a href="https://people.iith.ac.in/seshadri/">Dr. Seshadri Sravan Kumar V.</a></div>
+    <div class="xp-meta">Other TAs: Divyanshu Bhatt, Hitesh Donepudi, Gaurang Dahad, Pratik Nikam, Satvik Bejugam</div>
+    <div class="xp-links"><a href="https://people.iith.ac.in/seshadri/Courses/MatrixTheory/MT-2023.html">Course website: MT2023</a></div>
+  </div>
 
-6. **Semiconductor Device Fundamentals** (Fall '23)  
-   *Instructor: [Dr. Sushmee Badhulika](https://people.iith.ac.in/sbadh/)*  
-   *Teaching Assistant*  
-   *Other TAs: Lingam Nikhil, Manaswini Ravipati, Nishat Kumar Das, Om Priya Nanda, Piyush Kumar, Sourav Dhara*
+  <div class="xp-item">
+    <div class="xp-date">Fall '23</div>
+    <div class="xp-company"><strong class="accent">Semiconductor Device Fundamentals</strong></div>
+    <div class="xp-role">Teaching Assistant</div>
+    <div class="xp-meta">Instructor: <a href="https://people.iith.ac.in/sbadh/">Dr. Sushmee Badhulika</a></div>
+    <div class="xp-meta">Other TAs: Lingam Nikhil, Manaswini Ravipati, Nishat Kumar Das, Om Priya Nanda, Piyush Kumar, Sourav Dhara</div>
+  </div>
+</div>
 
 ---
 
 At CMU, I've served as a TA for:
 
-1. **Introduction to Machine Learning for Engineers** (Spring '26)  
-   *Instructors: [Dr. Gauri Joshi](https://www.andrew.cmu.edu/user/gaurij/), [Dr. Carlee Joe Wong](https://engineering.cmu.edu/directory/bios/joe-wong-carlee.html)*  
-   *Course website: [18661](https://www.andrew.cmu.edu/course/18-661/)*  
-   *Teaching Assistant*  
-   *Other TAs: Anupam Nayak, Hanqing Yang, Blessed Guda, Brandone Fonya, Candide Giramata, Gilbert Urinzwenimana, Victor Miene*
+<div class="xp">
+  <div class="xp-item">
+    <div class="xp-date">Spring '26</div>
+    <div class="xp-company"><strong class="accent">Introduction to Machine Learning for Engineers</strong></div>
+    <div class="xp-role">Teaching Assistant</div>
+    <div class="xp-meta">Instructors: <a href="https://www.andrew.cmu.edu/user/gaurij/">Dr. Gauri Joshi</a>, <a href="https://engineering.cmu.edu/directory/bios/joe-wong-carlee.html">Dr. Carlee Joe Wong</a></div>
+    <div class="xp-meta">Other TAs: Anupam Nayak, Hanqing Yang, Blessed Guda, Brandone Fonya, Candide Giramata, Gilbert Urinzwenimana, Victor Miene</div>
+    <div class="xp-links"><a href="https://www.andrew.cmu.edu/course/18-661/">Course website: 18661</a></div>
+  </div>
+</div>
 
 ---
 
