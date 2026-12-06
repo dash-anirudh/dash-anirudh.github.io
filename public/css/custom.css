@@ -30,9 +30,9 @@ h3 { font-size: 1.15rem; }
   .container { max-width: 58rem; }
 }
 
-/* Purple/pink highlight for names, e.g. <strong class="accent">NVIDIA</strong> */
+/* Rose pink highlight for names, e.g. <strong class="accent">NVIDIA</strong> */
 strong.accent {
-  color: #b23fc4;
+  color: #c2185b;
 }
 
 /* Work experience entries (see the Work Experience section of the home post) */
