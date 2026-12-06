@@ -104,8 +104,8 @@ strong.accent {
   font-weight: 400;
 }
 
-/* Vertical gap between one and two <br>s (about 1.4 lines).
+/* Extra vertical gap before a section (on top of normal paragraph/heading margins).
    Use <div class="spacer"></div> on its own line; change the height to taste. */
 .spacer {
-  height: 3.25rem;
+  height: .65rem;
 }
