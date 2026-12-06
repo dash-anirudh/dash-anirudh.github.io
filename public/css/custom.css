@@ -32,7 +32,7 @@ h3 { font-size: 1.15rem; }
 
 /* Rose pink highlight for names, e.g. <strong class="accent">NVIDIA</strong> */
 strong.accent {
-  color: #c2185b;
+  color: #d63384;
 }
 
 /* Work experience entries (see the Work Experience section of the home post) */
