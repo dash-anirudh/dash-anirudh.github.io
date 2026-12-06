@@ -107,5 +107,5 @@ strong.accent {
 /* Vertical gap between one and two <br>s (about 1.4 lines).
    Use <div class="spacer"></div> on its own line; change the height to taste. */
 .spacer {
-  height: 3.1rem;
+  height: 3.25rem;
 }
