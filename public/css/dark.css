@@ -160,3 +160,12 @@ html[data-theme="dark"] .xp-company strong.accent a { color: inherit; }
 html[data-theme="dark"] a strong { color: inherit; }
 html[data-theme="dark"] .xp-meta { color: #a0a0a0; }
 html[data-theme="dark"] .xp-sep { color: #555; }
+
+/* Publications */
+html[data-theme="dark"] .pub-badge { color: #e6e6e6; background-color: #3d3d3d; }
+html[data-theme="dark"] .pub-title { color: #e8e8e8; }
+html[data-theme="dark"] .pub-authors .me { color: #e8e8e8; }
+html[data-theme="dark"] .pub-where { color: #9a9a9a; }
+html[data-theme="dark"] .pub-btn { color: #ccc; border-color: #4a4a4a; }
+html[data-theme="dark"] .pub-btn:hover,
+html[data-theme="dark"] .pub-btn:focus { border-color: #999; background-color: #242424; }

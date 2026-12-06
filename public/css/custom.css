@@ -109,3 +109,69 @@ strong.accent {
 .spacer {
   height: .25rem;
 }
+
+/* Publications: venue badge on the left, details on the right */
+.pub {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+@media (max-width: 38em) {
+  .pub {
+    grid-template-columns: 1fr;
+    gap: .4rem;
+  }
+}
+.pub-badge {
+  display: inline-block;
+  padding: .15rem .55rem;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  color: #fff;
+  background-color: #6b6b6b;
+  border-radius: .25rem;
+}
+.pub-title {
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: #313131;
+  margin-bottom: .2rem;
+}
+.pub-authors {
+  font-size: .95rem;
+}
+.pub-authors .me {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.pub-where {
+  font-size: .95rem;
+  color: #717171;
+}
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .5rem;
+}
+.pub-btn {
+  padding: .2rem .75rem;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+  font-size: .7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #505050;
+  border: 1px solid #bbb;
+  border-radius: .2rem;
+}
+.pub-btn:hover,
+.pub-btn:focus {
+  text-decoration: none;
+  border-color: #505050;
+  background-color: #f5f5f5;
+}
