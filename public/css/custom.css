@@ -98,3 +98,8 @@ strong.accent {
 .xp-compact .xp-item {
   margin-bottom: .9rem;
 }
+
+/* Entry titles (company, lab, course, project, paper) are not bold */
+.xp-company strong {
+  font-weight: 400;
+}
